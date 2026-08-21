@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #fff;
+    text-align: center;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Título */
+.titulo {
+    margin: 0 0 10px;
+    font-size: clamp(2rem, 6vw, 4rem);
+    font-weight: bold;
+    animation: text-color 5s linear infinite;
+}
+
+@keyframes text-color {
+    0% {color: red;}
+    16% {color: orange;}
+    42% {color: green;}
+    56% {color: cyan;}
+    70% {color: blue;}
+    84% {color: deeppink;}
+    100% {color: red;}
+}
+
+/* Texto */
+.info {
+    margin: 0 0 30px;
+    padding: 0 15px;
+    color: #ccc;
+    font-size: clamp(1rem, 3vw, 1.4rem);
+}
+
+/* Área da soma */
+.sorteio {
+    width: min(90vw, 850px);
+    margin: 0 auto 30px;
+    padding: 25px 15px;
+    border: 2px solid red;
+    border-radius: 15px;
+    background-color: #151515;
+    font-size: clamp(1.2rem, 5vw, 3.5rem);
+    font-weight: bold;
+    white-space: nowrap;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    animation: border-color 5s linear infinite;
+}
+
+@keyframes border-color {
+
+    0% {border-color: red;}
+    16% {border-color: orange;}
+    42% {border-color: green;}
+    56% {border-color: cyan;}
+    70% {border-color: blue;}
+    84% {border-color: deeppink;}
+    100% {border-color: red;}
+}
+
+
+/* Botão */
+.butao_girar {
+    width: min(70vw, 300px);
+    padding: 12px 20px;
+    border: none;
+    border: solid rgb(0, 74, 0) 3px;
+    border-radius: 12px;
+    background-color: rgb(0, 171, 0);
+    color: white;
+    font-size: clamp(1.2rem, 4vw, 2rem);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.butao_girar:hover {
+    transform: scale(1.05);
+}
+
+.butao_girar:active {
+    transform: scale(0.97);
+}
+
+.butao_girar:disabled {
+    background-color: red;
+    border-color: rgb(157, 0, 0);
+}
+
+/* Rodapé */
+footer {
+    margin-top: 30px;
+
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* Celular */
+@media (max-width: 500px) {
+    .sorteio {
+        width: 95vw;
+        padding: 20px 5px;
+        font-size: 5vw;
+    }
+
+    .info {
+        margin-bottom: 20px;
+    }
+
+    footer {
+        margin-top: 20px;
+    }
+}
