@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivinhe</title>
+    <link rel="stylesheet" href="projectc.css">
+</head>
+<body onload="Admin()">
+    <header>
+        <h1>Adivinhe o Número</h1>
+        <p class="textA">Adivinhe um número entre 1 e 50</p>
+    </header>
+    <div class="container">
+        <div id="number" class="number">?</div>
+    </div>
+    <div class="display">
+        <p class="displayMsg" id="displayMsg"></p>
+        <p class="displayMsg">Você tem <span id="displayTnts">6</span> Tentativas!</p>
+        <form>
+            
+        </form>
+        <input type="number" id="nEnviar" class="nEnviar" value="01" min="1" max="50"><br>
+        <button class="bdisplay" onclick="Enviar()" id="bdisplay">Enviar</button>
+    </div>
+    <footer>&copy; RGB_Zone</footer>
+
+    <script src="projectc.js"></script>
+</body>
+</html>
